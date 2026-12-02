@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سوق.ماركت | عروض آخر العام على اللاب توب</title>
+<style>
+*{box-sizing:border-box}
+:root{--cream:#fff8ef;--ink:#3a2b22;--muted:#8a7466;--coral:#f4503f;--coral-d:#d63a2a;--gold:#ffb020;--green:#1f9d6b;--line:#ffe1c4}
+body{margin:0;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;min-height:100vh;
+background:radial-gradient(circle at 10% 0%,#ffe9c4 0,transparent 45%),radial-gradient(circle at 92% 6%,#ffdde6 0,transparent 42%),linear-gradient(180deg,#fffaf3,#fff3e6 60%,#fff8ef)}
+.wrap{max-width:900px;margin:0 auto;position:relative}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.brand{font-size:20px;font-weight:900;color:var(--coral-d)}.brand span{color:var(--gold)}
+.tag{font-size:12.5px;padding:6px 12px;border-radius:999px;background:#fff;color:var(--coral-d);font-weight:800;border:1.5px solid #ffd0b0;box-shadow:0 4px 10px rgba(244,80,63,.12)}
+.hero{padding:18px 20px 22px;text-align:center;position:relative;overflow:hidden}
+.badge{display:inline-block;padding:6px 14px;border-radius:999px;background:var(--green);color:#fff;font-size:13px;font-weight:800;letter-spacing:.3px}
+h1{margin:14px 0 0;font-size:40px;line-height:1.25;font-weight:900}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--coral),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{margin:12px auto 0;max-width:430px;font-size:16px;color:#6d5849;line-height:1.6}
+.timer{display:flex;justify-content:center;gap:10px;margin-top:20px;direction:ltr}
+.timer div{min-width:62px;padding:9px 6px;border-radius:14px;background:#fff;border:2px solid #ffd9a8;text-align:center;box-shadow:0 6px 14px rgba(255,176,32,.16)}
+.timer b{display:block;font-size:22px;color:var(--coral-d)}
+.timer small{font-size:11px;color:var(--muted)}
+.confetti{position:absolute;width:9px;height:14px;border-radius:3px;opacity:.9}
+.offers{display:grid;grid-template-columns:1fr;gap:14px;padding:6px 20px 24px}
+@media(min-width:640px){.offers{grid-template-columns:repeat(3,1fr)}}
+.offer{position:relative;padding:18px;border-radius:18px;background:#fff;border:1px solid var(--line);box-shadow:0 10px 22px rgba(244,80,63,.09);display:flex;flex-direction:column;gap:3px}
+.off{position:absolute;top:-10px;inset-inline-start:14px;font-size:12px;font-weight:900;padding:4px 10px;border-radius:8px;background:var(--coral);color:#fff;box-shadow:0 4px 10px rgba(244,80,63,.3)}
+.lap{width:58px;height:40px;margin-top:10px;display:block}
+.offer h3{margin:2px 0 0;font-size:17px;font-weight:800}
+.spec{font-size:12.5px;color:var(--muted)}
+.old{font-size:13px;color:#a8968a;text-decoration:line-through;margin-top:6px}
+.new{font-size:21px;font-weight:900;color:var(--coral-d)}
+.ship{font-size:12px;color:var(--green);font-weight:700}
+.login-wrap{padding:0 20px 26px;display:flex;justify-content:center}
+.panel{width:100%;max-width:410px;background:#fff;border-radius:22px;padding:26px 22px;border:2px solid #ffd9a8;box-shadow:0 16px 34px rgba(244,80,63,.14);text-align:center}
+.panel h2{margin:0 0 6px;font-size:21px;font-weight:900;color:var(--coral-d)}
+.sub{margin:0 0 18px;font-size:14px;color:#7a6555}
+form{display:flex;flex-direction:column;gap:10px;text-align:start}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+input{width:100%;height:48px;padding:0 14px;font-size:16px;border:1.5px solid #f0d6c2;border-radius:12px;background:#fffdfa;color:var(--ink);text-align:start}
+input:focus{outline:3px solid #ffe1b3;outline-offset:1px;border-color:var(--gold)}
+input::placeholder{color:#b9a99c}
+button.go{height:50px;margin-top:4px;border:0;border-radius:13px;background:linear-gradient(90deg,var(--coral),#ff7a3d);color:#fff;font-size:16.5px;font-weight:900;cursor:pointer;box-shadow:0 8px 18px rgba(244,80,63,.28)}
+button.go:disabled{background:#f3e4d8;color:#b2a294;box-shadow:none;cursor:default}
+.err{margin:2px 0 0;color:#c0392b;font-size:14px}
+.ok{display:flex;flex-direction:column;gap:8px;padding:16px;border-radius:14px;background:#eafaf1;border:1px solid #bfe9d2;color:#1c6b4c}
+.ok strong{font-size:16px}
+.code{align-self:center;direction:ltr;padding:6px 16px;border:2px dashed var(--green);border-radius:10px;font-size:17px;font-weight:800;letter-spacing:1.5px;color:#125c40;background:#fff}
+.again{align-self:center;background:none;border:0;color:#1c6b4c;font-size:15px;font-weight:700;text-decoration:underline;cursor:pointer}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="confetti" style="top:64px;inset-inline-start:8%;background:#f4503f;transform:rotate(18deg)"></span>
+  <span class="confetti" style="top:120px;inset-inline-start:16%;background:#ffb020;transform:rotate(-24deg)"></span>
+  <span class="confetti" style="top:78px;inset-inline-end:12%;background:#1f9d6b;transform:rotate(32deg)"></span>
+  <span class="confetti" style="top:150px;inset-inline-end:20%;background:#f4503f;transform:rotate(-12deg)"></span>
+  <div class="top"><div class="brand">سوق<span>.</span>ماركت</div><div class="tag">عروض آخر العام</div></div>
+  <div class="hero">
+    <span class="badge">تصفية نهاية العام</span>
+    <h1>لاب توب جديد<br><em>بأقل سعر في العام</em></h1>
+    <p class="lead">أدخل بريد Gmail الخاص بك واحصل على رمز خصم إضافي على أي لاب توب من المخزون. الكمية محدودة والعرض حتى نهاية العام.</p>
+    <div class="timer" dir="ltr" aria-label="الوقت المتبقي للعرض">
+      <div><b>02</b><small>يوم</small></div><div><b>11</b><small>ساعة</small></div><div><b>36</b><small>دقيقة</small></div><div><b>09</b><small>ثانية</small></div>
+    </div>
+  </div>
+  <div class="offers">
+    <div class="offer"><span class="off">خصم 30%</span><svg class="lap" viewBox="0 0 64 44" aria-hidden="true"><rect x="9" y="3" width="46" height="31" rx="4" fill="#fff" stroke="#f4503f" stroke-width="2.5"/><rect x="14" y="8" width="36" height="21" rx="2" fill="#fff4e2"/><path d="M18 13h20M18 18h26M18 23h14" stroke="#ffb020" stroke-width="2.5" stroke-linecap="round"/><rect x="2" y="36" width="60" height="6" rx="3" fill="#ffb020"/></svg><h3>Lenovo IdeaPad 3</h3><span class="spec">Core i5 · ذاكرة 8 جيجا · تخزين 256 SSD</span><span class="old">18,500 ج.م</span><span class="new">12,950 ج.م</span><span class="ship">توصيل مجاني</span></div>
+    <div class="offer"><span class="off">خصم 35%</span><svg class="lap" viewBox="0 0 64 44" aria-hidden="true"><rect x="9" y="3" width="46" height="31" rx="4" fill="#fff" stroke="#f4503f" stroke-width="2.5"/><rect x="14" y="8" width="36" height="21" rx="2" fill="#fff4e2"/><path d="M18 13h20M18 18h26M18 23h14" stroke="#ffb020" stroke-width="2.5" stroke-linecap="round"/><rect x="2" y="36" width="60" height="6" rx="3" fill="#ffb020"/></svg><h3>HP Pavilion 15</h3><span class="spec">Core i7 · ذاكرة 16 جيجا · تخزين 512 SSD</span><span class="old">24,000 ج.م</span><span class="new">15,600 ج.م</span><span class="ship">توصيل مجاني</span></div>
+    <div class="offer"><span class="off">خصم 25%</span><svg class="lap" viewBox="0 0 64 44" aria-hidden="true"><rect x="9" y="3" width="46" height="31" rx="4" fill="#fff" stroke="#f4503f" stroke-width="2.5"/><rect x="14" y="8" width="36" height="21" rx="2" fill="#fff4e2"/><path d="M18 13h20M18 18h26M18 23h14" stroke="#ffb020" stroke-width="2.5" stroke-linecap="round"/><rect x="2" y="36" width="60" height="6" rx="3" fill="#ffb020"/></svg><h3>Dell Inspiron 15</h3><span class="spec">Core i5 · ذاكرة 16 جيجا · تخزين 512 SSD</span><span class="old">27,500 ج.م</span><span class="new">20,600 ج.م</span><span class="ship">توصيل مجاني</span></div>
+  </div>
+  <div class="login-wrap">
+    <div class="panel">
+      <h2>احصل على رمز الخصم قبل انتهاء العرض</h2>
+      <p class="sub">أدخل بريدك الإلكتروني وسيظهر لك الرمز فورًا</p>
+      <form id="f" autocomplete="off">
+        <label for="email">بريد Gmail</label>
+        <input id="email" type="text" inputmode="email" dir="ltr" autocomplete="off" placeholder="example@gmail.com">
+        <input id="extra" type="text" autocomplete="off">
+        <button id="btn" class="go" type="submit" disabled>إظهار رمز الخصم</button>
+        <p id="err" class="err" hidden>تعذّر الإرسال، يرجى المحاولة مرة أخرى.</p>
+      </form>
+      <div id="ok" class="ok" hidden>
+        <strong>تم تسجيل بريدك بنجاح</strong>
+        <span>هذا رمز الخصم التجريبي الخاص بك:</span>
+        <span class="code">BF25</span>
+        <button id="again" class="again" type="button">تسجيل بريد آخر</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+var ENDPOINT = 'https://script.google.com/macros/s/AKfycbwYnqHsd9_emqwJP0bIimld0057Bp6qD58sCmcq3FnHGPgzp8jTZJ5x804zhuDYZnapUg/exec';
+var f = document.getElementById('f'), email = document.getElementById('email'), extra = document.getElementById('extra'), btn = document.getElementById('btn');
+var err = document.getElementById('err'), ok = document.getElementById('ok');
+function validEmail(v) { return /^[A-Za-z0-9._%+-]+@gmail\.com$/i.test(v); }
+email.addEventListener('input', function () { btn.disabled = !email.value.trim(); });
+f.addEventListener('submit', function (e) {
+  e.preventDefault();
+  var v = email.value.trim();
+  if (!v || btn.disabled) return;
+  if (!validEmail(v)) {
+    err.textContent = 'يرجى إدخال بريد Gmail صحيح ينتهي بـ @gmail.com، مثال: example@gmail.com';
+    err.hidden = false;
+    return;
+  }
+  btn.disabled = true; btn.textContent = 'جارٍ التحقق...'; err.hidden = true;
+  fetch(ENDPOINT + '?email=' + encodeURIComponent(v) + '&extra=' + encodeURIComponent(extra.value.trim()))
+    .then(function (r) { return r.json(); })
+    .then(function (j) {
+      if (!j.ok) throw new Error('rejected');
+      f.hidden = true; ok.hidden = false;
+    })
+    .catch(function () { err.textContent = 'تعذّر الإرسال، يرجى المحاولة مرة أخرى.'; err.hidden = false; })
+    .then(function () { btn.textContent = 'إظهار رمز الخصم'; btn.disabled = !email.value.trim(); });
+});
+document.getElementById('again').addEventListener('click', function () {
+  email.value = ''; extra.value = ''; btn.disabled = true; ok.hidden = true; f.hidden = false; email.focus();
+});
+</script>
+</body>
+</html>
